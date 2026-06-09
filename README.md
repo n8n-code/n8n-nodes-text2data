@@ -55,9 +55,9 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Analyze | GET Test api response without api key |
-| Categorize | GET Test api response without api key |
-| Extract | GET Test api response without api key |
+| Analyze | Get test api response without api key |
+| Categorize | Get test api response without api key |
+| Extract | Get test api response without api key |
 
 ---
 
